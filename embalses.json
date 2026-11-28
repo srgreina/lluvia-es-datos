@@ -3,35 +3,35 @@
   "16": {
    "capacidad_hm3": 57.54,
    "nombre": "La Concepción",
-   "pct": 46.2,
+   "pct": 46.1,
    "pct_anio_ant": 63.0,
-   "pct_sem_ant": 46.9,
-   "promedio_8_anios_hm3": 32.1,
-   "volumen_anio_ant_hm3": 36.24,
-   "volumen_hm3": 26.56,
-   "volumen_sem_ant_hm3": 26.99
+   "pct_sem_ant": 46.8,
+   "promedio_8_anios_hm3": 32.3,
+   "volumen_anio_ant_hm3": 36.26,
+   "volumen_hm3": 26.51,
+   "volumen_sem_ant_hm3": 26.94
   },
   "19": {
    "capacidad_hm3": 21.72,
    "nombre": "Casasola",
    "pct": 32.0,
    "pct_anio_ant": 38.7,
-   "pct_sem_ant": 32.4,
+   "pct_sem_ant": 32.3,
    "promedio_8_anios_hm3": 10.5,
    "volumen_anio_ant_hm3": 8.4,
-   "volumen_hm3": 6.96,
-   "volumen_sem_ant_hm3": 7.03
+   "volumen_hm3": 6.95,
+   "volumen_sem_ant_hm3": 7.01
   },
   "20": {
    "capacidad_hm3": 14.0,
    "nombre": "Limonero",
-   "pct": 95.5,
+   "pct": 95.4,
    "pct_anio_ant": 81.6,
    "pct_sem_ant": 95.9,
    "promedio_8_anios_hm3": 9.5,
    "volumen_anio_ant_hm3": 11.43,
-   "volumen_hm3": 13.37,
-   "volumen_sem_ant_hm3": 13.43
+   "volumen_hm3": 13.36,
+   "volumen_sem_ant_hm3": 13.42
   },
   "29": {
    "capacidad_hm3": 153.3,
@@ -41,19 +41,19 @@
    "pct_sem_ant": 93.6,
    "promedio_8_anios_hm3": 77.8,
    "volumen_anio_ant_hm3": 78.45,
-   "volumen_hm3": 143.48,
-   "volumen_sem_ant_hm3": 143.46
+   "volumen_hm3": 143.49,
+   "volumen_sem_ant_hm3": 143.49
   },
   "30": {
    "capacidad_hm3": 125.72,
    "nombre": "Guadalhorce",
-   "pct": 82.1,
+   "pct": 82.0,
    "pct_anio_ant": 35.0,
    "pct_sem_ant": 82.0,
-   "promedio_8_anios_hm3": 54.5,
+   "promedio_8_anios_hm3": 54.6,
    "volumen_anio_ant_hm3": 43.98,
-   "volumen_hm3": 103.2,
-   "volumen_sem_ant_hm3": 103.07
+   "volumen_hm3": 103.07,
+   "volumen_sem_ant_hm3": 103.14
   },
   "31": {
    "capacidad_hm3": 66.49,
@@ -61,8 +61,8 @@
    "pct": 57.3,
    "pct_anio_ant": 43.6,
    "pct_sem_ant": 57.3,
-   "promedio_8_anios_hm3": 27.4,
-   "volumen_anio_ant_hm3": 29.02,
+   "promedio_8_anios_hm3": 27.5,
+   "volumen_anio_ant_hm3": 29.0,
    "volumen_hm3": 38.08,
    "volumen_sem_ant_hm3": 38.08
   },
@@ -72,13 +72,13 @@
    "pct": 82.8,
    "pct_anio_ant": 42.8,
    "pct_sem_ant": 83.1,
-   "promedio_8_anios_hm3": 42.2,
+   "promedio_8_anios_hm3": 42.3,
    "volumen_anio_ant_hm3": 70.27,
-   "volumen_hm3": 136.16,
-   "volumen_sem_ant_hm3": 136.59
+   "volumen_hm3": 136.11,
+   "volumen_sem_ant_hm3": 136.54
   }
  },
- "fecha": "2026-11-27",
+ "fecha": "2026-11-28",
  "fuente": "SAIH Hidrosur (Junta de Andalucía). Datos de estaciones automáticas, no verificados y sin valor oficial.",
  "fuente_url": "https://www.redhidrosurmedioambiente.es/saih/informe/embalses",
  "hora": "08:00"

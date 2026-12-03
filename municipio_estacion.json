@@ -133,10 +133,10 @@
   "propia": false
  },
  "29020": {
-  "distancia_km": 5.9,
-  "estacion": "6032X",
-  "estacion_nombre": "RONDA  IES",
-  "orientativo": false,
+  "distancia_km": 18.1,
+  "estacion": "5919X",
+  "estacion_nombre": "OLVERA-COOP.AGRÍCOLA",
+  "orientativo": true,
   "propia": false
  },
  "29021": {
@@ -189,9 +189,9 @@
   "propia": false
  },
  "29028": {
-  "distancia_km": 8.3,
-  "estacion": "6032X",
-  "estacion_nombre": "RONDA  IES",
+  "distancia_km": 10.6,
+  "estacion": "6045X",
+  "estacion_nombre": "ALPANDEIRE",
   "orientativo": false,
   "propia": false
  },
@@ -210,9 +210,9 @@
   "propia": false
  },
  "29031": {
-  "distancia_km": 20.3,
-  "estacion": "6032X",
-  "estacion_nombre": "RONDA  IES",
+  "distancia_km": 21.9,
+  "estacion": "6143X",
+  "estacion_nombre": "COIN (AUTOMATICA)",
   "orientativo": true,
   "propia": false
  },
@@ -329,9 +329,9 @@
   "propia": false
  },
  "29048": {
-  "distancia_km": 17.7,
-  "estacion": "6032X",
-  "estacion_nombre": "RONDA  IES",
+  "distancia_km": 19.9,
+  "estacion": "5919X",
+  "estacion_nombre": "OLVERA-COOP.AGRÍCOLA",
   "orientativo": true,
   "propia": false
  },
@@ -511,9 +511,9 @@
   "propia": false
  },
  "29074": {
-  "distancia_km": 7.6,
-  "estacion": "6032X",
-  "estacion_nombre": "RONDA  IES",
+  "distancia_km": 11.4,
+  "estacion": "5911X",
+  "estacion_nombre": "GRAZALEMA-HELIPUERTO",
   "orientativo": false,
   "propia": false
  },
@@ -574,11 +574,11 @@
   "propia": false
  },
  "29084": {
-  "distancia_km": 1.4,
-  "estacion": "6032X",
-  "estacion_nombre": "RONDA  IES",
+  "distancia_km": 12.1,
+  "estacion": "6045X",
+  "estacion_nombre": "ALPANDEIRE",
   "orientativo": false,
-  "propia": true
+  "propia": false
  },
  "29085": {
   "distancia_km": 11.1,
@@ -714,9 +714,9 @@
   "propia": false
  },
  "29904": {
-  "distancia_km": 22.5,
-  "estacion": "6032X",
-  "estacion_nombre": "RONDA  IES",
+  "distancia_km": 25.3,
+  "estacion": "5919X",
+  "estacion_nombre": "OLVERA-COOP.AGRÍCOLA",
   "orientativo": true,
   "propia": false
  }

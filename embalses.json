@@ -3,13 +3,13 @@
   "16": {
    "capacidad_hm3": 57.54,
    "nombre": "La Concepción",
-   "pct": 45.0,
+   "pct": 44.9,
    "pct_anio_ant": 62.4,
-   "pct_sem_ant": 45.9,
-   "promedio_8_anios_hm3": 33.8,
-   "volumen_anio_ant_hm3": 35.93,
-   "volumen_hm3": 25.9,
-   "volumen_sem_ant_hm3": 26.41
+   "pct_sem_ant": 45.8,
+   "promedio_8_anios_hm3": 33.7,
+   "volumen_anio_ant_hm3": 35.88,
+   "volumen_hm3": 25.82,
+   "volumen_sem_ant_hm3": 26.35
   },
   "19": {
    "capacidad_hm3": 21.72,
@@ -17,7 +17,7 @@
    "pct": 31.7,
    "pct_anio_ant": 38.7,
    "pct_sem_ant": 32.0,
-   "promedio_8_anios_hm3": 10.2,
+   "promedio_8_anios_hm3": 10.1,
    "volumen_anio_ant_hm3": 8.4,
    "volumen_hm3": 6.89,
    "volumen_sem_ant_hm3": 6.94
@@ -26,12 +26,12 @@
    "capacidad_hm3": 14.0,
    "nombre": "Limonero",
    "pct": 94.7,
-   "pct_anio_ant": 80.8,
-   "pct_sem_ant": 95.4,
+   "pct_anio_ant": 80.6,
+   "pct_sem_ant": 95.3,
    "promedio_8_anios_hm3": 9.6,
-   "volumen_anio_ant_hm3": 11.31,
+   "volumen_anio_ant_hm3": 11.29,
    "volumen_hm3": 13.26,
-   "volumen_sem_ant_hm3": 13.35
+   "volumen_sem_ant_hm3": 13.34
   },
   "29": {
    "capacidad_hm3": 153.3,
@@ -40,9 +40,9 @@
    "pct_anio_ant": 51.3,
    "pct_sem_ant": 93.6,
    "promedio_8_anios_hm3": 77.9,
-   "volumen_anio_ant_hm3": 78.66,
-   "volumen_hm3": 143.57,
-   "volumen_sem_ant_hm3": 143.5
+   "volumen_anio_ant_hm3": 78.7,
+   "volumen_hm3": 143.59,
+   "volumen_sem_ant_hm3": 143.49
   },
   "30": {
    "capacidad_hm3": 125.72,
@@ -50,35 +50,35 @@
    "pct": 81.2,
    "pct_anio_ant": 34.9,
    "pct_sem_ant": 82.0,
-   "promedio_8_anios_hm3": 55.2,
-   "volumen_anio_ant_hm3": 43.83,
-   "volumen_hm3": 102.14,
-   "volumen_sem_ant_hm3": 103.07
+   "promedio_8_anios_hm3": 55.3,
+   "volumen_anio_ant_hm3": 43.89,
+   "volumen_hm3": 102.08,
+   "volumen_sem_ant_hm3": 103.14
   },
   "31": {
    "capacidad_hm3": 66.49,
    "nombre": "Conde de Guadalhorce",
-   "pct": 56.2,
-   "pct_anio_ant": 43.7,
-   "pct_sem_ant": 57.0,
-   "promedio_8_anios_hm3": 28.2,
-   "volumen_anio_ant_hm3": 29.03,
-   "volumen_hm3": 37.37,
-   "volumen_sem_ant_hm3": 37.93
+   "pct": 56.1,
+   "pct_anio_ant": 43.6,
+   "pct_sem_ant": 56.8,
+   "promedio_8_anios_hm3": 28.3,
+   "volumen_anio_ant_hm3": 29.02,
+   "volumen_hm3": 37.31,
+   "volumen_sem_ant_hm3": 37.77
   },
   "37": {
    "capacidad_hm3": 164.37,
    "nombre": "La Viñuela",
    "pct": 82.5,
    "pct_anio_ant": 42.7,
-   "pct_sem_ant": 82.8,
+   "pct_sem_ant": 82.7,
    "promedio_8_anios_hm3": 42.5,
-   "volumen_anio_ant_hm3": 70.21,
+   "volumen_anio_ant_hm3": 70.24,
    "volumen_hm3": 135.64,
-   "volumen_sem_ant_hm3": 136.06
+   "volumen_sem_ant_hm3": 136.01
   }
  },
- "fecha": "2026-12-06",
+ "fecha": "2026-12-07",
  "fuente": "SAIH Hidrosur (Junta de Andalucía). Datos de estaciones automáticas, no verificados y sin valor oficial.",
  "fuente_url": "https://www.redhidrosurmedioambiente.es/saih/informe/embalses",
  "hora": "08:00"

@@ -11,7 +11,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 711,
+     "horas_con_dato": 710,
      "mm": 30.2
     },
     "48h": {
@@ -135,7 +135,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 711,
+     "horas_con_dato": 710,
      "mm": 8.8
     },
     "48h": {
@@ -259,7 +259,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 711,
+     "horas_con_dato": 710,
      "mm": 10.4
     },
     "48h": {
@@ -383,8 +383,8 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 710,
-     "mm": 212.1
+     "horas_con_dato": 709,
+     "mm": 210.1
     },
     "48h": {
      "horas_con_dato": 42,
@@ -507,7 +507,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 706,
+     "horas_con_dato": 705,
      "mm": 23.2
     },
     "48h": {
@@ -623,7 +623,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 467,
+     "horas_con_dato": 466,
      "mm": 7.6
     },
     "48h": {
@@ -658,7 +658,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 710,
+     "horas_con_dato": 709,
      "mm": 21.6
     },
     "48h": {
@@ -782,8 +782,8 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 706,
-     "mm": 32.6
+     "horas_con_dato": 705,
+     "mm": 32.4
     },
     "48h": {
      "horas_con_dato": 39,
@@ -898,8 +898,8 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 706,
-     "mm": 26.8
+     "horas_con_dato": 705,
+     "mm": 26.6
     },
     "48h": {
      "horas_con_dato": 39,
@@ -1014,7 +1014,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 672,
+     "horas_con_dato": 671,
      "mm": 31.2
     },
     "48h": {
@@ -1130,7 +1130,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 709,
+     "horas_con_dato": 708,
      "mm": 24.8
     },
     "48h": {
@@ -1254,8 +1254,8 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 709,
-     "mm": 6.4
+     "horas_con_dato": 708,
+     "mm": 6.2
     },
     "48h": {
      "horas_con_dato": 43,
@@ -1378,7 +1378,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 704,
+     "horas_con_dato": 703,
      "mm": 9.2
     },
     "48h": {
@@ -1494,7 +1494,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 710,
+     "horas_con_dato": 709,
      "mm": 36.0
     },
     "48h": {
@@ -1618,7 +1618,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 662,
+     "horas_con_dato": 661,
      "mm": 24.2
     },
     "48h": {
@@ -1734,8 +1734,8 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 711,
-     "mm": 13.8
+     "horas_con_dato": 710,
+     "mm": 13.4
     },
     "48h": {
      "horas_con_dato": 43,
@@ -1858,8 +1858,8 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 711,
-     "mm": 9.6
+     "horas_con_dato": 710,
+     "mm": 9.2
     },
     "48h": {
      "horas_con_dato": 43,
@@ -1982,7 +1982,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 706,
+     "horas_con_dato": 705,
      "mm": 6.8
     },
     "48h": {
@@ -2098,7 +2098,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 711,
+     "horas_con_dato": 710,
      "mm": 11.6
     },
     "48h": {
@@ -2222,7 +2222,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 711,
+     "horas_con_dato": 710,
      "mm": 27.4
     },
     "48h": {
@@ -2346,7 +2346,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 711,
+     "horas_con_dato": 710,
      "mm": 23.6
     },
     "48h": {
@@ -2470,7 +2470,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 710,
+     "horas_con_dato": 709,
      "mm": 23.6
     },
     "48h": {
@@ -2599,7 +2599,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 706,
+     "horas_con_dato": 705,
      "mm": 8.6
     },
     "48h": {
@@ -2715,7 +2715,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 711,
+     "horas_con_dato": 710,
      "mm": 0.8
     },
     "48h": {
@@ -2839,7 +2839,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 706,
+     "horas_con_dato": 705,
      "mm": 0.2
     },
     "48h": {
@@ -2955,7 +2955,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 711,
+     "horas_con_dato": 710,
      "mm": 0.0
     },
     "48h": {
@@ -3079,7 +3079,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 706,
+     "horas_con_dato": 705,
      "mm": 0.0
     },
     "48h": {
@@ -3195,7 +3195,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 705,
+     "horas_con_dato": 704,
      "mm": 25.4
     },
     "48h": {
@@ -3298,7 +3298,7 @@
   }
  },
  "fuente": "AEMET (citar a AEMET como autora)",
- "generado_utc": "2026-12-13T02:47Z",
+ "generado_utc": "2026-12-13T03:21Z",
  "mes": "2026-12",
  "ultima_obs_utc": "2026-12-13T02:00Z",
  "ventana_horas": 24

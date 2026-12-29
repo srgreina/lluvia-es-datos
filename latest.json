@@ -702,7 +702,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 85,
+     "horas_con_dato": 84,
      "mm": 0.0
     },
     "48h": {
@@ -1833,7 +1833,7 @@
      "mm": 0.0
     },
     "30d": {
-     "horas_con_dato": 675,
+     "horas_con_dato": 674,
      "mm": 34.6
     },
     "48h": {
@@ -3751,7 +3751,7 @@
   }
  },
  "fuente": "AEMET (citar a AEMET como autora)",
- "generado_utc": "2026-12-29T00:41Z",
+ "generado_utc": "2026-12-29T01:00Z",
  "mes": "2026-12",
  "ultima_obs_utc": "2026-12-29T00:00Z",
  "ventana_horas": 24
